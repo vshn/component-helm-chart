@@ -8,9 +8,11 @@ on:
       - closed
 
 permissions:
+  # push the release tag
   contents: write
-  issues: write
+  # comment the planned version on the PR
   pull-requests: write
+  # dispatch the Release workflow for the new tag
   actions: write
 
 jobs:
